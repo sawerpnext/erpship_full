@@ -1,0 +1,8 @@
+.env
+.pyc
+__pycache__
+.db
+volumes
+sites.json (if you have sensitive site configs)
+node_modules
+.log
